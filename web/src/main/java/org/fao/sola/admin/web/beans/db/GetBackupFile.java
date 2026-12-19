@@ -12,7 +12,6 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.zip.GZIPOutputStream;
-import jakarta.annotation.ManagedBean;
 import jakarta.ejb.EJB;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.ServletOutputStream;
@@ -27,7 +26,6 @@ import org.sola.services.common.logging.LogUtility;
 /**
  * Returns Claim attachment, supporting resumable download
  */
-@ManagedBean
 public class GetBackupFile extends HttpServlet {
 
     private static final int DEFAULT_BUFFER_SIZE = 10240; // ..bytes = 10KB.
